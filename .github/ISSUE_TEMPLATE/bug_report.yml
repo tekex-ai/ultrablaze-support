@@ -5,13 +5,6 @@ body:
   - type: markdown
     attributes:
       value: "Thanks for helping! This report is **public**, so leave out anything personal."
-  - type: dropdown
-    id: edition
-    attributes:
-      label: Which app?
-      options: ["Go Ultra! (full)", "Go Ultra! Lite"]
-    validations:
-      required: true
   - type: input
     id: watch
     attributes:
