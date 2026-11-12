@@ -26,7 +26,7 @@ Workouts power up the character, in your sport's color, up to level 5. Your runn
 - **Hard:** a marathon of running (26.2 mi), or 100 mi of cycling, or 10 km of swimming.
 - **Ultra:** 50 mi of running, or 200 mi of cycling, or 20 km of swimming. One day that fills the Ultra bar by itself holds the top level for a week.
 
-In Hard and Ultra, walks and hikes count half, and rest days take the level down by one every two days; your next workout brings it back to what the bar says. A workout without distance (strength, golf and so on) adds one level on the day.
+In Hard and Ultra, walks and hikes count half, and rest days take the level down by one every two days. A workout never costs a level: it keeps the level you had the day before, or lifts it to what the bar says if that is higher. A workout without distance (strength, golf and so on) adds one level on the day.
 
 **How do I unlock the other characters?**
 Tom Tempo is there from the start. Trisha Threshold, Debbie Dash and Beast VO2 unlock after 25, 75 and 150 miles, counted from the day you install the face. Cycling and swimming count too, scaled to running (100 mi of cycling or 10 km of swimming count as a marathon), and walks and hikes count half. The Customize menu shows how far each character still is.
