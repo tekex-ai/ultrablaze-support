@@ -31,8 +31,24 @@ In Hard and Ultra, walks and hikes count half, and rest days take the level down
 **How do I unlock the other characters?**
 Tom Tempo is there from the start. Trisha Threshold, Debbie Dash and Beast VO2 unlock after 25, 75 and 150 miles, counted from the day you install the face. Cycling and swimming count too, scaled to running (100 mi of cycling or 10 km of swimming count as a marathon), and walks and hikes count half. The Customize menu shows how far each character still is.
 
-**Why did my unlock progress start again?**
-The distance counted for unlocks is kept on the watch, with the face. A watch face can't read your lifetime totals from Garmin, so if you delete the face from the watch, or move to a new watch, the count starts again from your last 7 days.
+**How do I earn stars?**
+One workout, one star. The star's color says how long the workout was:
+
+| Star | Run | Ride | Swim |
+|---|---|---|---|
+| Bronze | 5K | 20K | 750 m |
+| Silver | 10K | 40K | 1.5K |
+| Gold | Half marathon | 90K | 1.9K |
+| Purple | Marathon | 180K | 3.8K |
+| Ultra (purple with a ring) | 50K or more | 300K or more | 10K or more |
+
+A workout earns the best star its distance reaches (a half marathon is one gold, not a gold and a silver). Walks and hikes count half, so a 10K walk is a bronze. Shorter workouts earn no star, and still count toward the power-up and the characters. Stars never go away.
+
+**What does holding the watch face do?**
+On a touch watch, touch and hold the face: the character powers up, then a card shows your stars, the next character and your records. Hold again for your power level (how long it holds and how far the next level is), and once more for the star table.
+
+**Why did my stars or unlock progress start again?**
+Stars and the distance counted for unlocks are kept on the watch, with the face. A watch face can't read your lifetime totals from Garmin, so if you delete the face from the watch, or move to a new watch, both start again from your last 7 days.
 
 **Why does the character look beaten up?**
 That's your Body Battery: the lower it is, the more worn out the character looks.
