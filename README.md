@@ -45,7 +45,7 @@ One workout, one star. The star's color says how long the workout was:
 A workout earns the best star its distance reaches (a half marathon is one gold, not a gold and a silver). Walks and hikes count half, so a 10K walk is a bronze. Shorter workouts earn no star, and still count toward the power-up and the characters. Stars never go away.
 
 **What does holding the watch face do?**
-On a touch watch, touch and hold the face: the character powers up, then a card shows your stars, the next character and your records. Hold again for your power level (how long it holds and how far the next level is), and once more for the star table.
+On a touch watch, touch and hold the face: the character powers up, then a card shows your stars, the next character and your records. Hold the right side of the card for your power level (how long it holds and how far the next level is), and again for the star table; hold the left side to go back. Holding a data field opens that field's Garmin screen.
 
 **Why did my stars or unlock progress start again?**
 Stars and the distance counted for unlocks are kept on the watch, with the face. A watch face can't read your lifetime totals from Garmin, so if you delete the face from the watch, or move to a new watch, both start again from your last 7 days.
