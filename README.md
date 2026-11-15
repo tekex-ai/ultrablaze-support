@@ -10,7 +10,7 @@ Help, bug reports and ideas for **Go Ultra!**, the Garmin Connect IQ watch face 
 Issues here are **public**. Please don't post personal or health details you'd rather keep private; email them instead.
 
 ## Setting up the face
-- **On the watch:** hold the watch face (or press and hold the menu button), then choose **Customize** to pick the character, difficulty and data fields, and where the date goes (top left, top, or off).
+- **On the watch:** hold the watch face (or press and hold the menu button), then choose **Customize** to pick the character, difficulty and data fields, and where the date goes (bottom, top left, top, or off). By default the date sits along the bottom edge and the difficulty word sits at the top. With the distance and damage bars switched on, the date always sits at the top and the word at the bottom.
 - **On your phone:** Garmin Connect IQ app → *My Device* → *Go Ultra!* → *Settings*.
 
 ## FAQ
@@ -28,6 +28,8 @@ Workouts power up the character, in your sport's color, up to level 5. Your runn
 
 In Hard and Ultra, walks and hikes count half, and rest days take the level down by one every two days. A short workout keeps the level you had the day before for two more days, once; after that the level goes down as usual until a workout fills the bar to it again. A workout that fills the bar further lifts the level to what the bar says. A workout without distance (strength, golf and so on) adds one level on the day.
 
+While the character is powered up, small embers climb from the aura, more of them at higher levels, and the stars round the edge twinkle a little more often. They move once a second, only while you look at the watch, so they cost no battery.
+
 **How do I unlock the other characters?**
 Tom Tempo is there from the start. Trisha Threshold, Debbie Dash and Beast VO2 unlock after 25, 75 and 150 miles, counted from the day you install the face. Cycling and swimming count too, scaled to running (100 mi of cycling or 10 km of swimming count as a marathon), and walks and hikes count half. The Customize menu shows how far each character still is.
 
@@ -42,16 +44,23 @@ One workout, one star. The star's color says how long the workout was:
 | Purple | Marathon | 180K | 3.8K |
 | Ultra (purple with a ring) | 50K or more | 300K or more | 10K or more |
 
-A workout earns the best star its distance reaches (a half marathon is one gold, not a gold and a silver). Walks and hikes count half, so a 10K walk is a bronze. Shorter workouts earn no star, and still count toward the power-up and the characters. Stars never go away.
+A workout earns the best star its distance reaches (a half marathon is one gold, not a gold and a silver). Walks and hikes count half, so a 10K walk is a bronze. Shorter workouts earn no star, and still count toward the power-up and the characters. Stars never go away. A new star, or a newly unlocked character, is announced by a banner on the first three power-ups after it lands (a wrist raise or a touch-and-hold).
 
 **What does holding the watch face do?**
-On a touch watch, touch and hold the face: the character powers up, then a card shows your stars, the next character and your records. Hold the right side of the card for your power level (how long it holds and how far the next level is), and again for the star table; hold the left side to go back. Holding a data field opens that field's Garmin screen.
+On a touch watch, touch and hold the face: the character powers up, then a card appears. It has five pages. Hold the right half for the next page, hold the left half to go back, and hold past either end to close it. Small dots at the bottom show which page you are on. The card stays up for 10 seconds after your last hold.
+1. **Stars and records:** how many stars of each color, the last star you earned, your longest run, ride and swim, and your best week.
+2. **Power:** your level, how many rest days it holds, how far the next level is, your last 7 days against the full bar, and the mode.
+3. **Damage:** the damage level (see below) and how much more damage until the next one.
+4. **Characters:** how many you have unlocked, and the next one with a progress bar. Every mile of any workout counts. More characters are coming in future updates.
+5. **How stars work:** the table of what earns each star.
+
+Holding a data field opens that field's Garmin screen.
 
 **Why did my stars or unlock progress start again?**
 Stars and the distance counted for unlocks are kept on the watch, with the face. A watch face can't read your lifetime totals from Garmin, so if you delete the face from the watch, or move to a new watch, both start again from your last 7 days.
 
 **Why does the character look beaten up?**
-That's your Body Battery: the lower it is, the more worn out the character looks.
+That's your Body Battery. Damage is 100 minus your Body Battery. The damage level goes from 1 to 4: FRESH, SCUFFED, BATTERED and WRECKED. The character's look changes at damage 25, 50 and 75. Rest and sleep heal it. The Damage page on the card shows how much more damage until the next level.
 
 ## What's new
 See the [changelog](CHANGELOG.md).
