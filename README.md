@@ -10,7 +10,7 @@ Help, bug reports and ideas for **Go Ultra!**, the Garmin Connect IQ watch face 
 Issues here are **public**. Please don't post personal or health details you'd rather keep private; email them instead.
 
 ## Setting up the face
-- **On the watch:** hold the watch face (or press and hold the menu button), then choose **Customize** to pick the character, difficulty and data fields, and where the date goes (bottom, top left, top, or off). By default the date sits along the bottom edge and the difficulty word sits at the top. With the distance and damage bars switched on, the date always sits at the top and the word at the bottom.
+- **On the watch:** open the watch face menu (on most watches, hold the menu button and choose **Watch Face**), select **Go Ultra!**, then choose **Customize** to pick the character, difficulty and data fields, and where the date goes (bottom, top left, top, or off). By default the date sits along the bottom edge and the difficulty word sits at the top. With the distance and damage bars switched on, the date always sits at the top and the word at the bottom.
 - **On your phone:** Garmin Connect IQ app → *My Device* → *Go Ultra!* → *Settings*.
 
 ## FAQ
