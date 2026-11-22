@@ -16,7 +16,7 @@ body:
     id: versions
     attributes:
       label: App version and watch software version
-      description: "App version: Connect IQ phone app → My Device → Go Ultra!. Watch software: Settings → System → About on the watch."
+      description: "App version: Connect IQ phone app → My Device → UltraBlaze. Watch software: Settings → System → About on the watch."
       placeholder: "e.g. app 1.0.0, watch 21.18"
   - type: textarea
     id: what

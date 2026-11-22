@@ -1,6 +1,6 @@
-# Go Ultra! support
+# UltraBlaze support
 
-Help, bug reports and ideas for **Go Ultra!**, the Garmin Connect IQ watch face where an anime-style athlete powers up when you work out.
+Help, bug reports and ideas for **UltraBlaze**, the Garmin Connect IQ watch face where an anime-style athlete powers up when you work out.
 
 - 🐞 **Found a bug?** [Report it](../../issues/new?template=bug_report.yml)
 - 💡 **Have an idea?** [Suggest it](../../issues/new?template=idea.yml)
@@ -9,11 +9,11 @@ Help, bug reports and ideas for **Go Ultra!**, the Garmin Connect IQ watch face 
 
 Issues here are **public**. Please don't post personal or health details you'd rather keep private; email them instead. We read every message and usually reply within a few days.
 
-**Refunds:** Go Ultra! is sold through the Connect IQ Store, and refunds follow the store's return policy. If something doesn't work on your watch, email us first: we'd like to fix it.
+**Refunds:** UltraBlaze is sold through the Connect IQ Store, and refunds follow the store's return policy. If something doesn't work on your watch, email us first: we'd like to fix it.
 
 ## Setting up the face
-- **On the watch:** open the watch face menu (on most watches, hold the menu button and choose **Watch Face**), select **Go Ultra!**, then choose **Customize** to pick the character, difficulty and data fields, and where the date goes (bottom, top left, top, or off). By default the date sits along the bottom edge and the difficulty word sits at the top. With the distance and damage bars switched on, the date always sits at the top and the word at the bottom.
-- **On your phone:** Garmin Connect IQ app → *My Device* → *Go Ultra!* → *Settings*.
+- **On the watch:** open the watch face menu (on most watches, hold the menu button and choose **Watch Face**), select **UltraBlaze**, then choose **Customize** to pick the character, difficulty and data fields, and where the date goes (bottom, top left, top, or off). By default the date sits along the bottom edge and the difficulty word sits at the top. With the distance and damage bars switched on, the date always sits at the top and the word at the bottom.
+- **On your phone:** Garmin Connect IQ app → *My Device* → *UltraBlaze* → *Settings*.
 
 ## FAQ
 **A data field shows `--`.**
@@ -79,4 +79,4 @@ That's your Body Battery. Damage is 100 minus your Body Battery. The damage leve
 See the [changelog](CHANGELOG.md).
 
 ---
-Garmin, Connect IQ and Body Battery are trademarks of Garmin Ltd. or its subsidiaries. Go Ultra! is an independent app and is not affiliated with or endorsed by Garmin.
+Garmin, Connect IQ and Body Battery are trademarks of Garmin Ltd. or its subsidiaries. UltraBlaze is an independent app and is not affiliated with or endorsed by Garmin.

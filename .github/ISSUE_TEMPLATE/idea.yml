@@ -1,5 +1,5 @@
 name: Idea or feature request
-description: Suggest something new for Go Ultra!
+description: Suggest something new for UltraBlaze
 labels: ["idea"]
 body:
   - type: textarea
