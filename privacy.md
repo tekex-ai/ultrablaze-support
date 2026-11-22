@@ -1,6 +1,6 @@
 # Privacy policy: Go Ultra!
 
-*Effective: November 11, 2026*
+*Effective: November 22, 2026*
 
 **In short: the watch face doesn't collect, send or sell any of your data.**
 
@@ -13,9 +13,11 @@ To draw the face, Go Ultra! reads data that is already on your Garmin watch:
 All of this is processed **on your watch only**. The face has no internet permission, so it can't send anything anywhere.
 
 ## What the watch face saves
-On the watch only, the face saves your settings and a few totals worked out from your activities: your power-up level, the distance counted toward characters and stars, your longest run, ride and swim, and your weekly distances and goal streak. It does not save the activities themselves. Deleting the face from the watch deletes all of it.
+On the watch only, the face saves your settings and a few totals worked out from your activities: your power-up level, your stars and star dust, the distance counted toward characters, your longest run, ride and swim, and your weekly distances and goal streak. It does not save the activities themselves. Deleting the face from the watch deletes all of it.
 
 ## Garmin
+Go Ultra! is made by TekEx.AI ("we", "us"), not by Garmin. Anything you enter in the watch face or send to us goes to TekEx.AI, not to Garmin, and Garmin has no responsibility or liability for it.
+
 Downloads, purchases and app crash reports go through Garmin's Connect IQ store and are covered by [Garmin's privacy policy](https://www.garmin.com/privacy/). Crash reports from Garmin show the developer only technical details (watch model, app version, where the app stopped), not who you are.
 
 ## When you contact us
