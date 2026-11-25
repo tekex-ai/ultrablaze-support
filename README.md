@@ -28,14 +28,14 @@ Workouts power up the character, in your sport's color, up to level 5. Your runn
 - **Hard:** a marathon of running (26.2 mi), or 100 mi of cycling, or 10 km of swimming.
 - **Ultra:** 50 mi of running, or 200 mi of cycling, or 20 km of swimming. One day that fills the Ultra bar by itself holds the top level for a week.
 
-In Hard and Ultra, walks and hikes count half, and rest days take the level down by one every two days. A short workout keeps the level you had the day before for two more days, once; after that the level goes down as usual until a workout fills the bar to it again. A workout that fills the bar further lifts the level to what the bar says. A workout without distance (strength, golf and so on) adds one level on the day.
+Walks and hikes count as running in every mode. In Hard and Ultra, rest days take the level down by one every two days. A short workout keeps the level you had the day before for two more days, once; after that the level goes down as usual until a workout fills the bar to it again. A workout that fills the bar further lifts the level to what the bar says. A workout without distance (strength, golf and so on) adds one level on the day.
 
 With no recent workouts (level 0) the athlete stands on a small moon under a band of faint stars. The higher the level, the hotter and brighter the aura burns: taller flames, and at level 5 a lit sphere and brighter shafts of light.
 
 While the character is powered up, small two-tone embers climb from the aura, more of them at higher levels, and the stars round the edge twinkle a little more often. They move once a second, only while you look at the watch, so they cost no battery.
 
 **How do I unlock the other characters?**
-Tom Tempo is there from the start. Trisha Threshold, Debbie Dash and Beast VO2 unlock after 25, 75 and 150 miles, counted from the day you install the face. Cycling and swimming count too, scaled to running (100 mi of cycling or 10 km of swimming count as a marathon), and walks and hikes count half. The Customize menu shows how far each character still is.
+Tom Tempo is there from the start. Trisha Threshold, Debbie Dash and Beast VO2 unlock after 25, 75 and 150 miles, counted from the day you install the face. Cycling and swimming count too, scaled to running (100 mi of cycling or 10 km of swimming count as a marathon), and walks and hikes count as running. The Customize menu shows how far each character still is.
 
 **How do I earn stars?**
 A workout earns the best star its distance reaches, and what is left of the distance earns again. The star's color says how far:
@@ -51,7 +51,7 @@ A workout earns the best star its distance reaches, and what is left of the dist
 
 - A 5.2 mi run earns a bronze for the first 5K and two teal for the 2 miles left. A half marathon is one gold.
 - A workout within 1% of a distance counts: a 5K your watch measures as 4.97 km is a bronze.
-- Walks and hikes go by the run column at half their distance, so a 2-mile walk is a teal. A multisport workout goes by the ride column.
+- Walks and hikes go by the run column, so a 1-mile walk is a teal and a 5K walk a bronze. A multisport workout goes by the ride column.
 - Every workout still counts toward the power-up and the characters, star or not.
 
 Stars stay for as long as the face stays on the watch (see "Why did my stars or unlock progress start again?" below). A new star, or a newly unlocked character, is announced by a banner on the first three power-ups after it lands (a wrist raise or a touch-and-hold). The banner names the workout that earned it.
