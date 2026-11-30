@@ -1,6 +1,6 @@
 # Privacy policy: UltraBlaze
 
-*Effective: November 22, 2026*
+*Effective: November 30, 2026*
 
 **In short: the watch face doesn't collect, send or sell any of your data.**
 

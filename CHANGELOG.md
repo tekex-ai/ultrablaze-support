@@ -1,4 +1,4 @@
 # What's new
 
-## Coming soon
-UltraBlaze is getting ready for the Connect IQ store.
+## 1.0.0 (November 2026)
+First release.
