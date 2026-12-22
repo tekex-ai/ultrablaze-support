@@ -9,7 +9,7 @@ Help, bug reports and ideas for **UltraBlaze**, the Garmin Connect IQ watch face
 
 Issues here are **public**. Please don't post personal or health details you'd rather keep private; email them instead. We read every message and usually reply within a few days.
 
-**Refunds:** UltraBlaze is sold through the Connect IQ Store, and refunds follow the store's return policy: you can return a purchase within 48 hours. If something doesn't work on your watch, email us first: we'd like to fix it.
+**Price:** UltraBlaze is free during launch, with every character and setting included. It will become a paid app later. When it does, Garmin may ask you to buy it to keep using it. If something doesn't work on your watch, email us: we'd like to fix it.
 
 ## Setting up the face
 - **On the watch:** open the watch face menu (on most watches, hold the menu button and choose **Watch Face**), select **UltraBlaze**, then choose **Customize** to pick the character, difficulty and data fields, and where the date goes (bottom, top left, top, or off). By default the date sits along the bottom edge and the difficulty word sits at the top. With the distance and damage bars switched on, the date always sits at the top and the word at the bottom.
